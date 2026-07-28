@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   root: "static",
-  base: "/vestafi-premium-preview/",
+    base: "/vestafi-reference-preview/",
   publicDir: "../public",
   plugins: [react()],
   build: {
